@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+langchain-openai
+langchain-core
+sentence-transformers
+faiss-cpu
+numpy
+pydantic

@@ -1,0 +1,56 @@
+body {
+  background: #0b0c10;
+  color: #e5e7eb;
+  font-family: system-ui, sans-serif;
+  margin: 0;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 24px;
+}
+
+section {
+  padding: 16px;
+  background: #111827;
+  margin: 16px 0;
+  border-radius: 10px;
+}
+
+textarea {
+  width: 100%;
+  padding: 12px;
+  background: #0f172a;
+  border: 1px solid #374151;
+  color: white;
+  border-radius: 8px;
+}
+
+button {
+  padding: 12px;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button[disabled] {
+  opacity: .4;
+  cursor: not-allowed;
+}
+
+.status.ok { color: #22c55e; }
+.status.busy { color: #60a5fa; }
+.status.error { color: #ef4444; }
+
+.box {
+  padding: 10px;
+  border: 1px dashed #475569;
+  border-radius: 8px;
+}
+
+.muted {
+  color: #94a3b8;
+}

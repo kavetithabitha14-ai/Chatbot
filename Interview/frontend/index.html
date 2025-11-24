@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Math Question Refinement Bot</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Math Question Refinement Bot</h1>
+
+    <section>
+      <label>Your question</label>
+      <textarea id="questionInput" rows="6"></textarea>
+      <div class="row">
+        <button id="validateBtn">Validate</button>
+        <button id="refineBtn" disabled>Refine</button>
+        <button id="similarBtn" disabled>Find Similar</button>
+      </div>
+      <div id="status" class="status"></div>
+    </section>
+
+    <section>
+      <h2>Validation</h2>
+      <div id="validationBox" class="box muted">No validation yet.</div>
+    </section>
+
+    <section>
+      <h2>Refinement History</h2>
+      <ol id="historyList" class="box muted"></ol>
+    </section>
+
+    <section>
+      <h2>Similar Questions</h2>
+      <div id="similarBox" class="box muted">No results yet.</div>
+    </section>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
